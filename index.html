@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emmanuel Scur</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a quality engineer's portfolio, confident and exact
+   IDEA a test-run report: every claim reads like a passing check with evidence
+   PICTURE career drawn at true time scale as a swelling band, phases named on it
+   COLOUR white ground, navy ink, clear blue for what matters, pale blue bands
+   TYPE Inter Tight 300 very large for display, Inter for text
+   LAYOUT laptop: name and figures over a full-width career band; phone: name, band, figures */
+:root{color-scheme:light;--bg:#ffffff;--bg2:#f1f6fe;--ink:#0b1f3a;--soft:#3b4f6e;--mute:#66778f;--rose:#1f6feb;--dusk:#5b8fd6;--line:rgba(11,31,58,.12)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--rose)}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding:12px max(5vw,16px)}
+nav b{font:600 17px "Inter Tight",sans-serif}
+nav .links{display:flex;flex-wrap:wrap;gap:4px 18px}
+nav .links a{color:var(--soft);text-decoration:none;font-size:15px;padding:6px 0}
+nav .links a:hover,nav .links a:focus-visible{color:var(--rose)}
+h1{font:300 clamp(44px,7vw,88px)/1.02 "Inter Tight",sans-serif;letter-spacing:-.03em;margin:0;text-wrap:balance}
+h2{font:500 clamp(30px,4vw,44px)/1.08 "Inter Tight",sans-serif;letter-spacing:-.02em;margin:0 0 8px;text-wrap:balance}
+h3{font:600 20px/1.25 "Inter Tight",sans-serif;margin:0 0 6px}
+.role{font-size:clamp(18px,2.2vw,22px);color:var(--soft);margin:14px 0 0;max-width:46ch}
+.lede{color:var(--soft);max-width:64ch;margin:0 0 28px}
+.hero-top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.fig1{border-top:1px solid var(--line);padding-top:10px}
+.fig1 .n{font:300 clamp(36px,5vw,52px)/1 "Inter Tight",sans-serif;color:var(--rose);white-space:nowrap}
+.fig1 .t{font-size:14px;color:var(--soft);margin-top:4px}
+.fig{position:relative;height:250px;margin-top:36px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font-family:Inter,sans-serif;paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--rose);color:#fff;background:var(--rose);cursor:pointer;font-family:inherit}
+.btn.ghost{background:transparent;color:var(--rose)}
+.btn:focus-visible,nav a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.alt{background:var(--bg2)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px}
+.alt .card{background:var(--bg)}
+.card.wide{grid-column:1/-1}
+.card .kind{font-size:13px;color:var(--dusk);margin-bottom:6px}
+.card p{margin:0 0 12px;color:var(--soft)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:13px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--soft)}
+.check{display:flex;gap:10px;align-items:flex-start;color:var(--soft);margin:6px 0}
+.check::before{content:"";flex:none;width:18px;height:18px;margin-top:4px;border-radius:50%;background:var(--rose) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.5l2.6 2.6L13 6.5' fill='none' stroke='%23ffffff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}
+.feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px 48px;align-items:center}
+.quote{font:300 clamp(24px,3vw,34px)/1.2 "Inter Tight",sans-serif;letter-spacing:-.01em;margin:0}
+.quote em{font-style:normal;color:var(--rose)}
+.job{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:8px 40px;padding:26px 0;border-top:1px solid var(--line)}
+.job .when{color:var(--mute);font-size:15px}
+.job .when b{display:block;color:var(--ink);font:600 18px "Inter Tight",sans-serif;margin-bottom:2px}
+.job ul{margin:0;padding-left:18px;color:var(--soft)}
+.job li{margin:4px 0}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.awards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.aw .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 12px;align-items:center;margin-bottom:10px}
+.aw .cat{font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;color:#fff}
+.aw .date{font-size:14px;color:var(--mute);white-space:nowrap}
+.aw blockquote{margin:0 0 10px;font:300 21px/1.3 "Inter Tight",sans-serif;color:var(--ink)}
+.aw .by{font-size:14px;color:var(--mute);margin:0}
+.contact{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 48px;align-items:center}
+.addr{font:500 clamp(20px,2.6vw,28px) "Inter Tight",sans-serif;overflow-wrap:anywhere}
+#copied{color:var(--rose);font-size:14px;min-height:1.4em;margin-top:8px}
+footer{color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+@media(max-width:900px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.hero-top,.feature,.contact{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.awards,.grid,.skills{grid-template-columns:minmax(0,1fr)}.fig{height:300px}.hero-top{display:flex;flex-direction:column;align-items:stretch}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Emmanuel Scur</b><div class="links"><a href="#work">Work</a><a href="#highlight">Highlight</a><a href="#awards">Awards</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
+
+<header class="band"><div class="wrap">
+  <div class="hero-top">
+    <div>
+      <h1>Emmanuel Scur</h1>
+      <p class="role">Software Development Engineer in Test. I build test automation, validate data and AI systems, and fix production problems for enterprise customers.</p>
+      <div class="cta"><a class="btn" href="#work">See my work</a><a class="btn ghost" href="#contact">Get in touch</a></div>
+    </div>
+    <div class="figs" id="figs"></div>
+  </div>
+  <div class="fig" id="career" role="img" aria-label="Career timeline at PTC from June 2020 to November 2026: IoT application support, then SDET on PTC's IoT platform, then SDET on PTC's Central AI team."><svg id="cs"></svg></div>
+</div></header>
+
+<section class="band alt" id="work"><div class="wrap">
+  <h2>Selected work</h2>
+  <p class="lede">Frameworks and projects from PTC, from industrial IoT analytics to LLM-powered products.</p>
+  <div class="grid" id="projects"></div>
+</div></section>
+
+<section class="band" id="highlight"><div class="wrap feature">
+  <p class="quote">Restored <em>Lockheed Martin's production system</em> in a 3-hour working session after a failed upgrade.</p>
+  <div>
+    <h3>When production went down</h3>
+    <p style="color:var(--soft);margin:0 0 10px">A ThingWorx, Navigate, and Flow upgrade failed at Lockheed Martin and took their production system offline. I led the working session with engineers from other teams to find the cause and bring it back up.</p>
+    <div class="check">Production system restored the same day</div>
+    <div class="check">Recognized with a Customer First award</div>
+    <div class="check">Lockheed Martin's representative: &ldquo;PTC brought in Seal Team 6.&rdquo;</div>
+  </div>
+</div></section>
+
+<section class="band alt" id="awards"><div class="wrap">
+  <h2>Awards and recognition</h2>
+  <p class="lede">Four PTC Applause awards, nominated by managers and colleagues, for customer support and release testing.</p>
+  <div class="awards" id="awardgrid"></div>
+</div></section>
+
+<section class="band" id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <p class="lede">Nearly 7 years at PTC, moving from customer support into quality engineering.</p>
+  <div id="jobs"></div>
+  <div class="job"><div class="when"><b>Education</b>May 2020</div><div><h3>B.S. in Computer Science</h3><p style="margin:0;color:var(--soft)">University of Central Florida</p></div></div>
+</div></section>
+
+<section class="band alt" id="skills"><div class="wrap">
+  <h2>Skills and tools</h2>
+  <p class="lede">What I use day to day, grouped by the kind of work.</p>
+  <div class="skills" id="skillgrid"></div>
+</div></section>
+
+<section class="band" id="contact"><div class="wrap contact">
+  <div>
+    <h2>Let's talk</h2>
+    <p class="lede" style="margin:0">Open to SDET, QA automation, data quality, and support engineering roles. Based in Apopka, Florida, near Orlando.</p>
+  </div>
+  <div>
+    <div class="addr">emscur@gmail.com</div>
+    <div class="cta"><a class="btn" href="mailto:emscur@gmail.com">Email me</a><button class="btn ghost" id="copy" type="button">Copy email</button></div>
+    <div id="copied" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<footer class="band" style="padding-block:24px"><div class="wrap">Emmanuel Scur · Software Development Engineer in Test</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const figs=[["~7 yrs","enterprise software at PTC"],["4+ yrs","as an SDET"],["90%","less testing effort from automation"],["4 awards","PTC recognitions for customer and release work"]];
+document.getElementById('figs').innerHTML=figs.map(f=>`<div class="fig1"><div class="n">${esc(f[0])}</div><div class="t">${esc(f[1])}</div></div>`).join('');
+
+const projects=[
+ {w:1,k:"AI · Observability",t:"AI agent observability",d:"Built a Python/PyTest framework that validates AI agents end to end, from the agent's tool execution through to the traces, spans, and logs it produces in Datadog. Tests also confirm that records in Snowflake match what Datadog captured, so agent behavior and its telemetry agree.",tags:["Python","PyTest","Datadog traces and spans","Datadog logs","Snowflake","AI agents","End-to-end"]},
+ {k:"AI · Billing data",t:"AI credit calculator",d:"Built the Python/PyTest framework for a calculator that converts LLM token usage into customer credits for billing. Tests query Snowflake by request ID and check input, output, and total tokens against the calculator's results.",tags:["Python","PyTest","Snowflake","SQL","API testing"]},
+ {k:"AI · PLM",t:"Windchill AI plugin",d:"Built a PyTest framework for an AI plugin that helps customers find duplicate parts in their PLM systems, covering functional, security, end-to-end, and performance testing.",tags:["Python","PyTest","Security testing","Locust"]},
+ {k:"Industrial IoT",t:"IoT platform automation framework",d:"Started with hands-on manual testing to learn the product, then built and maintained its Java and Selenium WebDriver automation framework, and verified installation and upgrade paths.",tags:["Java","Selenium","Regression","Upgrade testing"]},
+ {k:"CI/CD",t:"Automation in the pipeline",d:"Integrated automated regression suites and shell scripts into Jenkins and GitLab CI/CD. Across frameworks, automation cut testing effort by 90%.",tags:["Jenkins","GitLab CI/CD","Shell","Playwright","TypeScript"]},
+ {k:"APIs and data",t:"API and data validation",d:"Automated REST API tests in PyTest for status codes, response bodies, and error handling across positive and negative cases, with Postman for manual checks. ETL and data integrity checks with SQL in PostgreSQL and Snowflake.",tags:["REST","Postman","PostgreSQL","ETL"]},
+ {k:"AI-assisted testing",t:"Claude Code and Copilot",d:"Use Claude Code and GitHub Copilot to generate test cases, test data, edge-case tests, and automation code, with AI code completion to speed up framework work.",tags:["Claude Code","GitHub Copilot","Test data"]}
+];
+document.getElementById('projects').innerHTML=projects.map(p=>`<article class="card${p.w?' wide':''}"><div class="kind">${esc(p.k)}</div><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><div class="tags">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div></article>`).join('');
+
+const jobs=[
+ {r:"Software Development Engineer in Test",w:"May 2022 to Nov 2026",b:["Built and maintained UI, API, integration, and end-to-end automation in Java/Selenium, Python/PyTest, and Playwright/TypeScript.","Joined PTC's Central AI team to test LLM-powered products, including AI agent observability, the AI credit calculator, and the Windchill AI plugin.","Diagnosed failures with Datadog traces and spans, Prometheus and Grafana metrics, logs, and Linux over SSH.","Ran performance tests with Locust and security tests for XSS and SQL injection.","Wrote clear defect reports in Jira and worked with developers in Agile sprints."]},
+ {r:"IoT Application Support Engineer",w:"Jun 2020 to May 2022",b:["Supported enterprise customers including Lockheed Martin, the U.S. Navy, and Rockwell Automation on PTC's IoT platform, Navigate, and Flow.","Led installations, upgrades, and patching, troubleshooting Linux environments, Apache Tomcat, and SQL databases.","Deployed and troubleshot RabbitMQ messaging for the IoT platform.","Managed a ticket queue in Salesforce, filed bugs in Jira, and tracked cloud requests in ServiceNow."]}
+];
+document.getElementById('jobs').innerHTML=jobs.map(j=>`<div class="job"><div class="when"><b>PTC</b>${esc(j.w)}</div><div><h3>${esc(j.r)}</h3><ul>${j.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>`).join('');
+
+const awards=[
+ {d:"Dec 2023",c:"Boldness & Agility",col:"#0d4fb8",t:"Analytics D release testing",q:"Extensive regression testing on multiple systems within a short period was commendable.",n:"Put in weekend hours during the release endgame and reported high-priority bugs in release-candidate checks so the release shipped on time.",by:"Mangesh Khake"},
+ {d:"Sep 2022",c:"Excellence & Innovation",col:"#5b8fd6",t:"Thanks for your commitment",q:"Worked over and above to ensure the TLA release meets the quality standards.",n:"Helped test late-found issues on the TLA/DPM 1.2 release, even while on PTO.",by:"Neetu Verma"},
+ {d:"Dec 2021",c:"Customer First",col:"#1f6feb",t:"Navigate and ThingWorx collaboration on Lockheed Martin",q:"PTC brought in Seal Team 6.",n:"Lockheed Martin's representative, after a 3-hour working session got their Navigate, ThingWorx, and Flow upgrade working.",by:"Tony Schmitz"},
+ {d:"Feb 2021",c:"Customer First",col:"#1f6feb",t:"A passion for customer success",q:"Helped resolve the critical cases for many key IoT customers.",n:"Recognized for sound decisions and for finding root causes, sometimes with incomplete information.",by:"Milan Shah"}
+];
+document.getElementById('awardgrid').innerHTML=awards.map(a=>`<article class="card aw"><div class="top"><span class="cat" style="background:${a.col}">${esc(a.c)}</span><span class="date">${esc(a.d)}</span></div><h3>${esc(a.t)}</h3><blockquote>&ldquo;${esc(a.q)}&rdquo;</blockquote><p style="color:var(--soft);margin:0 0 10px">${esc(a.n)}</p><p class="by">Nominated by ${esc(a.by)}</p></article>`).join('');
+
+const skills=[
+ ["Languages","Python, Java, TypeScript, JavaScript, SQL, shell scripting, PowerShell"],
+ ["Test automation","PyTest, Selenium WebDriver, Playwright, Postman, REST API testing"],
+ ["Testing","Functional, regression, integration, end-to-end, ETL and data, performance, security, upgrade"],
+ ["CI/CD and infrastructure","Jenkins, GitLab CI/CD, Git, Docker, Kubernetes, Linux"],
+ ["Observability","Datadog traces and spans, Prometheus, PromQL, Grafana, log analysis"],
+ ["Data, tools, and AI","PostgreSQL, Snowflake, RabbitMQ, Jira, ServiceNow, Salesforce, Claude Code, GitHub Copilot, Agile"]
+];
+document.getElementById('skillgrid').innerHTML=skills.map(s=>`<div class="card"><h3>${esc(s[0])}</h3><p style="margin:0">${esc(s[1])}</p></div>`).join('');
+
+const phases=[
+ {s:2020+5/12,e:2022+4/12,label:"IoT support",sub:"Lockheed Martin, U.S. Navy, Rockwell",c:"#bcd4f6",h:.42},
+ {s:2022+4/12,e:2024+9/12,label:"SDET, IoT platform",sub:"Java and Selenium framework",c:"#7aa7e8",h:.68},
+ {s:2024+9/12,e:2026+11/12,label:"SDET, Central AI team",sub:"LLM products, PyTest, Snowflake",c:"#1f6feb",h:1}
+];
+const s=document.getElementById('cs');
+const draw=()=>{
+ const W=s.clientWidth,H=s.clientHeight,narrow=W<560;
+ const L=4,R=W-4,top=narrow?70:58,base=H-34,x0=2020+5/12,x1=2026+11/12;
+ const X=v=>L+(v-x0)/(x1-x0)*(R-L);
+ let out='';
+ phases.forEach((p,i)=>{
+  const a=X(p.s),b=X(p.e),hh=(base-top)*p.h,y=base-hh;
+  out+=`<rect x="${a.toFixed(1)}" y="${y.toFixed(1)}" width="${(b-a-3).toFixed(1)}" height="${hh.toFixed(1)}" rx="6" fill="${p.c}" opacity="${.75+i*.12}"/>`;
+  out+=`<rect x="${a.toFixed(1)}" y="${y.toFixed(1)}" width="${(b-a-3).toFixed(1)}" height="3" fill="${p.c}"/>`;
+  const lx=a+10,ly=y-(narrow?30:28);
+  if(narrow){
+   out+=`<text x="${lx}" y="${base-hh+20}" font-size="13" font-weight="600" fill="#0b1f3a" style="stroke:none">${i+1}</text>`;
+  }else{
+   out+=`<text x="${lx}" y="${ly}" font-size="15" font-weight="600" fill="#0b1f3a">${p.label}</text><text x="${lx}" y="${ly+18}" font-size="13" fill="#3b4f6e">${p.sub}</text>`;
+  }
+ });
+ [2021,2022,2023,2024,2025,2026].forEach((yr,i)=>{
+  if(narrow&&i%2)return;
+  const x=X(yr);
+  out+=`<line x1="${x}" x2="${x}" y1="${base}" y2="${base+6}" stroke="rgba(11,31,58,.35)"/><text x="${x}" y="${base+22}" font-size="13" fill="#66778f" text-anchor="middle">${yr}</text>`;
+ });
+ out+=`<line x1="${L}" x2="${R}" y1="${base}" y2="${base}" stroke="rgba(11,31,58,.3)"/>`;
+ if(narrow){
+  phases.forEach((p,i)=>{out+=`<text x="${L}" y="${16+i*18}" font-size="13" fill="#0b1f3a"><tspan font-weight="600" fill="${p.c}">${i+1}</tspan>  ${p.label}</text>`;});
+ }
+ s.innerHTML=out;
+};
+const ro=new ResizeObserver(draw);ro.observe(s);
+
+const copyBtn=document.getElementById('copy'),msg=document.getElementById('copied');
+copyBtn.addEventListener('click',async()=>{
+ try{await navigator.clipboard.writeText('emscur@gmail.com');msg.textContent='Email copied.';}
+ catch(e){msg.textContent='Copy blocked here. The address is shown above.';}
+});
+}
+</script>
+</body>
+</html>
