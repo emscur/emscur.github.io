@@ -118,7 +118,7 @@ footer{color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 
 <section class="band alt" id="awards"><div class="wrap">
   <h2>Awards and recognition</h2>
-  <p class="lede">Four PTC Applause awards, nominated by managers and colleagues, for customer support and release testing.</p>
+  <p class="lede">Four PTC Applause awards, nominated by managers and directors, for customer support and release testing.</p>
   <div class="awards" id="awardgrid"></div>
 </div></section>
 
@@ -173,10 +173,10 @@ const jobs=[
 document.getElementById('jobs').innerHTML=jobs.map(j=>`<div class="job"><div class="when"><b>PTC</b>${esc(j.w)}</div><div><h3>${esc(j.r)}</h3><ul>${j.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>`).join('');
 
 const awards=[
- {d:"Dec 2023",c:"Boldness & Agility",col:"#0d4fb8",t:"Analytics D release testing",q:"Extensive regression testing on multiple systems within a short period was commendable.",n:"Put in weekend hours during the release endgame and reported high-priority bugs in release-candidate checks so the release shipped on time.",by:"Mangesh Khake"},
- {d:"Sep 2022",c:"Excellence & Innovation",col:"#5b8fd6",t:"Thanks for your commitment",q:"Worked over and above to ensure the TLA release meets the quality standards.",n:"Helped test late-found issues on the TLA/DPM 1.2 release, even while on PTO.",by:"Neetu Verma"},
- {d:"Dec 2021",c:"Customer First",col:"#1f6feb",t:"Navigate and ThingWorx collaboration on Lockheed Martin",q:"PTC brought in Seal Team 6.",n:"Lockheed Martin's representative, after a 3-hour working session got their Navigate, ThingWorx, and Flow upgrade working.",by:"Tony Schmitz"},
- {d:"Feb 2021",c:"Customer First",col:"#1f6feb",t:"A passion for customer success",q:"Helped resolve the critical cases for many key IoT customers.",n:"Recognized for sound decisions and for finding root causes, sometimes with incomplete information.",by:"Milan Shah"}
+ {d:"Dec 2023",c:"Boldness & Agility",col:"#0d4fb8",t:"Release testing under pressure",q:"Extensive regression testing on multiple systems within a short period was commendable.",n:"Put in weekend hours during the release endgame and reported high-priority bugs in release-candidate checks so the release shipped on time.",by:"a QA Manager"},
+ {d:"Sep 2022",c:"Excellence & Innovation",col:"#5b8fd6",t:"Thanks for your commitment",q:"You both have exhibited great commitment.",n:"Helped test late-found issues to keep a product release on quality standards, even while on PTO.",by:"the QA Director"},
+ {d:"Dec 2021",c:"Customer First",col:"#1f6feb",t:"Navigate and ThingWorx collaboration on Lockheed Martin",q:"PTC brought in Seal Team 6.",n:"Lockheed Martin's representative, after a 3-hour working session got their Navigate, ThingWorx, and Flow upgrade working.",by:"an IoT Support Manager"},
+ {d:"Feb 2021",c:"Customer First",col:"#1f6feb",t:"A passion for customer success",q:"Helped resolve the critical cases for many key IoT customers.",n:"Recognized for sound decisions and for finding root causes, sometimes with incomplete information.",by:"my IoT Support Manager"}
 ];
 document.getElementById('awardgrid').innerHTML=awards.map(a=>`<article class="card aw"><div class="top"><span class="cat" style="background:${a.col}">${esc(a.c)}</span><span class="date">${esc(a.d)}</span></div><h3>${esc(a.t)}</h3><blockquote>&ldquo;${esc(a.q)}&rdquo;</blockquote><p style="color:var(--soft);margin:0 0 10px">${esc(a.n)}</p><p class="by">Nominated by ${esc(a.by)}</p></article>`).join('');
 
